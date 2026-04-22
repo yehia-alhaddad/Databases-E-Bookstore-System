@@ -1,0 +1,12 @@
+all E-Bookstore database tables:
+latest books - books in the shopping cart for each member which have not been check-out
+
+publishers - 
+latest books - 
+manager - 
+feedbacks - 
+members - 
+orders - 
+orderDetails - 
+shopping carts - 
+reviews - 

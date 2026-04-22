@@ -1,0 +1,83 @@
+1- publishers
+
+PublisherID (Primary Key)
+PublisherName
+Address
+ContactNumber
+PublishedBook
+
+2- reviews
+
+ReviewID (Primary Key)
+MemberID (Foreign Key)
+BookID (Foreign Key)
+Rating
+ReviewText
+DatePosted
+
+3- manager
+
+ManagerID (Primary Key)
+Name
+Phone
+Email
+
+4- Manager_Order
+
+OrderID (Primary Key)
+ManagerID (Foreign Key)
+PublisherID (Foreign Key)
+OrderDate
+OrderStatus
+TotalAmount
+
+5- members
+
+MemberID (Primary Key)
+FirstName
+LastName
+Email
+DateJoined
+
+6- books
+
+BookID (Primary Key)
+Genre
+Price
+Author
+PublishedDate
+ISBN
+Title
+
+7- Member_Order
+
+OrderID (Primary Key)
+MemberID (Foreign Key)
+TotalAmount
+OrderDate
+ShippingAddress
+OrderStatus
+
+8- payment_details
+
+PaymentID (Primary Key)
+MemberID (Foreign Key)
+CardNumber
+CVV
+ExpiryDate
+BillingAddress
+
+9- cart
+
+CartID (Primary Key)
+MemberID (Foreign Key)
+TotalAmount
+CartStatus
+
+10- deliveries
+
+DeliveryID (Primary Key)
+OrderID (Foreign Key)
+DeliveryDate
+DeliveryStatus
+TrackingNumber
