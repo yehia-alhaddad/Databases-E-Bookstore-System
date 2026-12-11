@@ -1,4 +1,8 @@
-# Databases — E-Bookstore System
+# E-Bookstore Database System (SQL)
 
-* Architected a relational database for an online bookstore, tracking robust inventory metadata, cart logistics, and user metrics.
-* Formulated efficient SQL queries utilizing Data Manipulation Language (DML) to aggregate product reviews and analyze shopping behaviors.
+Relational database design and SQL implementation for an E-Bookstore system, developed for the Introduction to Databases module.
+
+## Contents
+- `SQL Databases/` — SQL scripts and database schemas.
+- `SQL Server/` — SQL Server scripts.
+- `assignment/` — Coursework implementation files.
