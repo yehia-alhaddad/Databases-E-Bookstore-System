@@ -1,8 +1,16 @@
-# E-Bookstore Database System (SQL)
+# E-Bookstore Relational Database System
 
-Relational database design and SQL implementation for an E-Bookstore system, developed for the Introduction to Databases module.
+A relational database schema and SQL implementation for an online bookstore, supporting inventory, customer orders, and transaction management.
 
-## Contents
-- `SQL Databases/` — SQL scripts and database schemas.
-- `SQL Server/` — SQL Server scripts.
-- `assignment/` — Coursework implementation files.
+## Key Features
+- Normalized entity-relationship design
+- SQL table definitions, constraints, and queries
+- Multi-dialect SQL scripts for relational database servers
+
+## Project Structure
+- `SQL Databases/` — Core SQL schemas and query scripts
+- `SQL Server/` — SQL Server-specific scripts
+- `assignment/` — Database implementation files
+
+## Tech Stack
+- SQL, Microsoft SQL Server
