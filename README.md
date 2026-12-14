@@ -1,16 +1,23 @@
 # E-Bookstore Relational Database System
 
-A relational database schema and SQL implementation for an online bookstore, supporting inventory, customer orders, and transaction management.
+Relational database schemas, SQL scripts, and entity-relationship documentation for an E-Bookstore and supporting sample databases.
 
-## Key Features
-- Normalized entity-relationship design
-- SQL table definitions, constraints, and queries
-- Multi-dialect SQL scripts for relational database servers
-
-## Project Structure
-- `SQL Databases/` — Core SQL schemas and query scripts
-- `SQL Server/` — SQL Server-specific scripts
-- `assignment/` — Database implementation files
+## Repository Structure
+``text
+├── sql/
+│   ├── create-databases.sql
+│   ├── create-db-store.sql
+│   ├── create-db-invoicing.sql
+│   ├── create-db-inventory.sql
+│   ├── create-db-hr.sql
+│   └── SQLQuery1.sql
+├── docs/
+│   ├── all E-Bookstore database tables.txt
+│   ├── database tables.txt
+│   ├── database.txt
+│   └── 3 types of relationship between entities.docx
+└── README.md
+``
 
 ## Tech Stack
-- SQL, Microsoft SQL Server
+- SQL, Microsoft SQL Server (T-SQL)
